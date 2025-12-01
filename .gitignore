@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements
+.env
+.env.*
+
+# Dossiers de données PostgreSQL
+data/
+backups/
+
+# Éditeurs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
